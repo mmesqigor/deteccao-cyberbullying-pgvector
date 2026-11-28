@@ -77,7 +77,8 @@ Copie o arquivo `.env.example` para `.env` e preencha a senha do PostgreSQL. O `
 Antes de executar a etapa de armazenamento no notebook, execute os scripts SQL na seguinte ordem no PostgreSQL:
 
 ```bash
-psql -U postgres -f postgresql/criacao_db_tabelas.sql
+psql -U postgres -c 'CREATE DATABASE "CyberbullyingDetection";'
+psql -U postgres -d CyberbullyingDetection -f postgresql/criacao_db_tabelas.sql
 psql -U postgres -d CyberbullyingDetection -f postgresql/criacao_indices_hnsw.sql
 psql -U postgres -d CyberbullyingDetection -f postgresql/algoritmo_knn.sql
 ```
