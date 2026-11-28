@@ -8,6 +8,8 @@ Trabalho de Conclusão de Curso (TCC) apresentado como parte dos requisitos exig
 - **Autor:** Igor Melo Mesquita
 - **Orientadora:** Profa. Dra. Maria Camila Nardini Barioni
 
+URI: https://repositorio.ufu.br/handle/123456789/49941
+
 ---
 
 A facilidade de acesso às redes sociais intensificou episódios de cyberbullying entre os usuários, prática que afeta negativamente a vida das vítimas. Diante dessa problemática, este trabalho tem como objetivo avaliar a aplicabilidade do PGVector (uma extensão para criar Sistemas de Gerenciamento de Banco de Dados Vetoriais) em processos de detecção de mensagens potencialmente associadas ao cyberbullying, unindo busca por similaridade semântica a um modelo supervisionado de aprendizado de máquina. Com esse propósito, dados da plataforma X (antigo Twitter) foram coletados e submetidos a etapas de pré-processamento textual, representação vetorial, amostragem, armazenamento no PostgreSQL com a extensão PGVector, classificação e avaliação dos resultados. Na etapa de classificação, foram comparados três modelos de geração de embeddings — SBERT, BERT e FastText —, cada um combinado ao algoritmo kNN executado diretamente no SGBDV, por meio de uma função implementada em PL/pgSQL. Os resultados demonstraram que o SBERT apresentou o melhor desempenho (k=9, f1-score de 0,77), superando o BERT (k=7, f1-score de 0,65) e o FastText (k=5, f1-score de 0,59), confirmando que embeddings otimizados para comparação por similaridade são mais adequados a esse tipo de tarefa. Conclui-se que o PostgreSQL, por meio do PGVector, é capaz de atuar como um ambiente completo de classificação por similaridade, validando sua aplicabilidade para a detecção de cyberbullying.
