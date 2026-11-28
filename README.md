@@ -60,7 +60,13 @@ Como sugestões para trabalhos futuros, destacam-se: investigar estratégias par
 py -3.11 -m pip install pandas numpy psycopg2-binary pgvector contractions emoji emot urlextract nltk langdetect sentence-transformers torch transformers fasttext-wheel scikit-learn matplotlib seaborn umap-learn
 ```
 
-O notebook também baixa automaticamente, na primeira execução, recursos do NLTK (`words`, `wordnet`, `omw-1.4`, `averaged_perceptron_tagger`, `punkt`, entre outros) e o modelo pré-treinado do FastText para inglês.
+O notebook também baixa automaticamente, na primeira execução, recursos do NLTK (`words`, `wordnet`, `omw-1.4`, `averaged_perceptron_tagger`, `punkt`, entre outros) e os modelos SBERT e BERT do Hugging Face.
+
+### Modelo FastText
+
+O modelo pré-treinado do FastText para inglês (`cc.en.300.bin`, ~7 GB) não está incluso no repositório e não é baixado automaticamente. Baixe o arquivo compactado em [fasttext.cc](https://fasttext.cc/docs/en/crawl-vectors.html), descompacte e coloque em:
+
+    FastText/cc.en.300.bin
 
 ## Como Reproduzir
 
