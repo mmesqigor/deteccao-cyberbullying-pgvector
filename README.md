@@ -57,7 +57,7 @@ Como sugestões para trabalhos futuros, destacam-se: investigar estratégias par
 ## Instalação das dependências
 
 ```bash
-py -3.11 -m pip install pandas numpy psycopg2-binary pgvector contractions emoji emot urlextract nltk langdetect sentence-transformers torch transformers fasttext-wheel scikit-learn matplotlib seaborn umap-learn
+py -3.11 -m pip install pandas numpy psycopg2-binary pgvector contractions emoji emot urlextract nltk langdetect sentence-transformers torch transformers fasttext-wheel scikit-learn matplotlib seaborn umap-learn python-dotenv
 ```
 
 O notebook também baixa automaticamente, na primeira execução, recursos do NLTK (`words`, `wordnet`, `omw-1.4`, `averaged_perceptron_tagger`, `punkt`, entre outros) e os modelos SBERT e BERT do Hugging Face.
@@ -67,6 +67,10 @@ O notebook também baixa automaticamente, na primeira execução, recursos do NL
 ### Obter os dados
 
 O dataset de tweets rotulados (`datasets/cyberbullying_tweets.csv`) e o dicionário de gírias (`datasets/girias.csv`) já estão inclusos no repositório.
+
+### Configurar as credenciais
+
+Copie o arquivo `.env.example` para `.env` e preencha a senha do PostgreSQL. O `.env` está no `.gitignore` e não é enviado ao repositório.
 
 ### Configurar o banco de dados
 
